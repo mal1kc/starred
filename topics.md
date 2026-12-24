@@ -273,6 +273,7 @@
 
 ## android 
 
+- [Omega-Destroyer/PairFree](https://github.com/Omega-Destroyer/PairFree) - Open-source Android app to control wireless earbuds and headphones from one app: Soundcore, Bose, JBL, Sony, Galaxy Buds, AirPods, Nothing, Pixel Buds, SOUNDPEATS, QCY, 1MORE, EarFun, Cambridge Audio,
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [ASEbrahim/MaliBridge](https://github.com/ASEbrahim/MaliBridge) - Play Steam and PC games on Android phones and tablets with a Mali GPU, on the device's own driver. Free.
 - [choganhq/chogan](https://github.com/choganhq/chogan) - Short, finishable games in one free, offline, open-source app: board, card, puzzle and arcade. No ads, no trackers.
@@ -1611,6 +1612,7 @@
 
 ## open-source 
 
+- [Omega-Destroyer/PairFree](https://github.com/Omega-Destroyer/PairFree) - Open-source Android app to control wireless earbuds and headphones from one app: Soundcore, Bose, JBL, Sony, Galaxy Buds, AirPods, Nothing, Pixel Buds, SOUNDPEATS, QCY, 1MORE, EarFun, Cambridge Audio,
 - [choganhq/chogan](https://github.com/choganhq/chogan) - Short, finishable games in one free, offline, open-source app: board, card, puzzle and arcade. No ads, no trackers.
 - [offa/android-foss](https://github.com/offa/android-foss) - A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy.
 - [FossifyOrg/Calculator](https://github.com/FossifyOrg/Calculator) - A calculator for quick simple calculations with a nice user interface and no ads
@@ -2631,6 +2633,7 @@
 
 ## windows 
 
+- [Omega-Destroyer/PairFree](https://github.com/Omega-Destroyer/PairFree) - Open-source Android app to control wireless earbuds and headphones from one app: Soundcore, Bose, JBL, Sony, Galaxy Buds, AirPods, Nothing, Pixel Buds, SOUNDPEATS, QCY, 1MORE, EarFun, Cambridge Audio,
 - [BlueHeisenberg/SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) - Kill shader compilation stutter before you play. Compiles your games' shaders into the GPU driver's cache ahead of time. Windows, NVIDIA and AMD.
 - [boratanrikulu/gecit](https://github.com/boratanrikulu/gecit) - DPI bypass tool - eBPF on Linux, TUN on macOS/Windows.
 - [bol-van/zapret2](https://github.com/bol-van/zapret2) - anti-dpi software
